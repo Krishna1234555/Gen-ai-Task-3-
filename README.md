@@ -45,21 +45,6 @@ It demonstrates how to build an end-to-end **LLM pipeline** using LangChain and 
 
 ---
 
-## 📂 Project Structure
-
-```
-AI-Resume-Screening-System/
-│
-├── AI_resume_screening.ipynb   # Main notebook file
-├── .env                        # API keys (not shared publicly)
-├── requirements.txt            # Required libraries
-├── README.md                   # Project documentation
-│
-└── sample_data/
-    ├── sample_resume.txt
-    └── sample_job_description.txt
-```
-
 * Prompt Engineering
 * LLM Workflow Design
 * LangChain Pipelines
